@@ -1,0 +1,31 @@
+test_after_grace (test_main.PawnTests.test_after_grace) ... ok
+test_before_issue (test_main.PawnTests.test_before_issue) ... ok
+test_cap (test_main.PawnTests.test_cap) ... ok
+test_closed_excluded (test_main.PawnTests.test_closed_excluded) ... ok
+test_date_order (test_main.PawnTests.test_date_order) ... ok
+test_double_close (test_main.PawnTests.test_double_close) ... ok
+test_duplicate (test_main.PawnTests.test_duplicate) ... ok
+test_empty (test_main.PawnTests.test_empty) ... ok
+test_grace_boundary (test_main.PawnTests.test_grace_boundary) ... ok
+test_half_up (test_main.PawnTests.test_half_up) ... ok
+test_negative (test_main.PawnTests.test_negative) ... ok
+test_nonfinite (test_main.PawnTests.test_nonfinite) ... ok
+test_payment_and_copy (test_main.PawnTests.test_payment_and_copy) ... ok
+test_regular (test_main.PawnTests.test_regular) ... ok
+test_wrong_payment (test_main.PawnTests.test_wrong_payment) ... ok
+test_zero_days (test_main.PawnTests.test_zero_days) ... ok
+test_calendar (test_storage.StorageTests.test_calendar) ... ok
+test_concurrent_redemption (test_storage.StorageTests.test_concurrent_redemption) ... ok
+test_conflict (test_storage.StorageTests.test_conflict) ... ok
+test_foreign_key (test_storage.StorageTests.test_foreign_key) ... ok
+test_grace (test_storage.StorageTests.test_grace) ... ok
+test_persistence (test_storage.StorageTests.test_persistence) ... ok
+test_quote (test_storage.StorageTests.test_quote) ... ok
+test_repeat (test_storage.StorageTests.test_repeat) ... ok
+test_rollback (test_storage.StorageTests.test_rollback) ... ok
+test_wrong_amount (test_storage.StorageTests.test_wrong_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.044s
+
+OK
